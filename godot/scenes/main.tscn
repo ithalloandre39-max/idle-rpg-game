@@ -1,0 +1,165 @@
+[gd_scene load_steps=2 format=3 uid="uid://b1a47cbmnt05g"]
+
+[ext_resource type="Script" path="res://scripts/game_manager.gd" uid="uid://dhfkx3v4njwlt"]
+
+[node name="Main" type="Node"]
+script = ExtResource("res://scripts/game_manager.gd")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" type="Control" parent="CanvasLayer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="HeroSelectionPanel" type="PanelContainer" parent="CanvasLayer/Control"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -200.0
+offset_right = 250.0
+offset_bottom = 200.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/HeroSelectionPanel"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 490.0
+margin_bottom = 390.0
+
+[node name="Title" type="Label" parent="CanvasLayer/Control/HeroSelectionPanel/VBoxContainer"]
+text = "Escolha seu Herói"
+theme_override_font_sizes/font_size = 24
+
+[node name="HeroGrid" type="GridContainer" parent="CanvasLayer/Control/HeroSelectionPanel/VBoxContainer"]
+columns = 2
+
+[node name="GameScreen" type="PanelContainer" parent="CanvasLayer/Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+visible = false
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 990.0
+margin_bottom = 790.0
+
+[node name="Header" type="HBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer"]
+
+[node name="Title" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Header"]
+text = "⚔️ Idle RPG Turnos"
+theme_override_font_sizes/font_size = 28
+
+[node name="Stats" type="HBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Header"]
+size_flags_horizontal = 4
+
+[node name="GoldLabel" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Header/Stats"]
+text = "🪙 Ouro: 0"
+
+[node name="LevelLabel" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Header/Stats"]
+text = "📊 Nível: 1"
+
+[node name="Battlefield" type="HBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer"]
+size_flags_vertical = 3
+
+[node name="HeroPanel" type="PanelContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield"]
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 490.0
+margin_bottom = 390.0
+
+[node name="Name" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer"]
+text = "🛡️ Herói"
+theme_override_font_sizes/font_size = 18
+
+[node name="HeroSprite" type="ColorRect" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer"]
+color = Color(0.4, 0.4, 0.4, 1)
+custom_minimum_size = Vector2(100, 100)
+
+[node name="Stats" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer"]
+
+[node name="HP" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer/Stats"]
+text = "HP: 100/100"
+
+[node name="ATK" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer/Stats"]
+text = "ATK: 5"
+
+[node name="DEF" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/HeroPanel/VBoxContainer/Stats"]
+text = "DEF: 0"
+
+[node name="EnemyPanel" type="PanelContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield"]
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 490.0
+margin_bottom = 390.0
+
+[node name="Name" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer"]
+text = "👾 Inimigo"
+theme_override_font_sizes/font_size = 18
+
+[node name="EnemySprite" type="ColorRect" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer"]
+color = Color(0.6, 0.2, 0.2, 1)
+custom_minimum_size = Vector2(100, 100)
+
+[node name="Stats" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer"]
+
+[node name="HP" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer/Stats"]
+text = "HP: 30/30"
+
+[node name="ATK" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer/Stats"]
+text = "ATK: 2"
+
+[node name="Level" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Battlefield/EnemyPanel/VBoxContainer/Stats"]
+text = "Level: 1"
+
+[node name="LogPanel" type="PanelContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+
+[node name="LogOutput" type="RichTextLabel" parent="CanvasLayer/Control/GameScreen/VBoxContainer/LogPanel"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 970.0
+margin_bottom = 90.0
+text = "A batalha começou..."
+scroll_active = false
+
+[node name="Controls" type="HBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer"]
+size_flags_vertical = 0
+
+[node name="AttackBtn" type="Button" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Controls"]
+text = "⚔️ Atacar Agora"
+size_flags_horizontal = 3
+
+[node name="ShopBtn" type="Button" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Controls"]
+text = "🏪 Loja"
+size_flags_horizontal = 3
+
+[node name="ChangeHeroBtn" type="Button" parent="CanvasLayer/Control/GameScreen/VBoxContainer/Controls"]
+text = "🔄 Trocar Herói"
+size_flags_horizontal = 3
+
+[node name="ShopPanel" type="PanelContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer"]
+visible = false
+custom_minimum_size = Vector2(0, 150)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/ShopPanel"]
+margin_left = 10.0
+margin_top = 10.0
+margin_right = 970.0
+margin_bottom = 140.0
+
+[node name="Title" type="Label" parent="CanvasLayer/Control/GameScreen/VBoxContainer/ShopPanel/VBoxContainer"]
+text = "🏪 Loja de Upgrades"
+theme_override_font_sizes/font_size = 18
+
+[node name="ShopGrid" type="GridContainer" parent="CanvasLayer/Control/GameScreen/VBoxContainer/ShopPanel/VBoxContainer"]
+columns = 4
+
+[node name="Timer" type="Timer" parent="."]
