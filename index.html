@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚔️ Idle RPG Turnos</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sprites.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Seleção de Herói -->
+    <div id="hero-selection" class="modal">
+      <div class="modal-content">
+        <h2>Escolha seu Herói</h2>
+        <div class="hero-grid">
+          <!-- Heróis serão inseridos por JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Jogo Principal -->
+    <div id="game-screen" class="hidden">
+      <header>
+        <h1>⚔️ Idle RPG Turnos</h1>
+        <div class="header-stats">
+          <span>🧙 Ouro: <strong id="gold">0</strong></span>
+          <span>📊 Nível: <strong id="level">1</strong></span>
+        </div>
+      </header>
+
+      <!-- Arena de Batalha -->
+      <section class="battlefield">
+        <div class="unit hero-unit">
+          <div class="sprite hero-sprite" id="hero-sprite"></div>
+          <h3 id="hero-name">Herói</h3>
+          <div class="stats">
+            <div class="stat-row">
+              <span>HP:</span>
+              <div class="health-bar">
+                <div id="hero-hp-fill" class="health-fill"></div>
+              </div>
+              <span id="hero-hp-text">100/100</span>
+            </div>
+            <div class="stat-row">
+              <span>ATK:</span>
+              <strong id="hero-atk">5</strong>
+            </div>
+            <div class="stat-row">
+              <span>DEF:</span>
+              <strong id="hero-def">0</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="unit enemy-unit">
+          <div class="sprite enemy-sprite" id="enemy-sprite"></div>
+          <h3 id="enemy-name">Inimigo</h3>
+          <div class="stats">
+            <div class="stat-row">
+              <span>HP:</span>
+              <div class="health-bar">
+                <div id="enemy-hp-fill" class="health-fill"></div>
+              </div>
+              <span id="enemy-hp-text">30/30</span>
+            </div>
+            <div class="stat-row">
+              <span>ATK:</span>
+              <strong id="enemy-atk">2</strong>
+            </div>
+            <div class="stat-row">
+              <span>LVL:</span>
+              <strong id="enemy-level">1</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Log de Batalha -->
+      <section class="battle-log">
+        <div id="log" class="log-content">A batalha começou...</div>
+      </section>
+
+      <!-- Controles -->
+      <section class="controls">
+        <button class="btn btn-primary" onclick="attackNow()">⚔️ Atacar Agora</button>
+        <button class="btn btn-secondary" onclick="toggleShop()">🏪 Loja</button>
+        <button class="btn btn-secondary" onclick="changeHero()">🔄 Trocar Herói</button>
+      </section>
+
+      <!-- Loja -->
+      <section id="shop" class="shop hidden">
+        <h3>🏪 Loja de Upgrades</h3>
+        <div class="shop-grid">
+          <!-- Upgrades serão inseridos por JS -->
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

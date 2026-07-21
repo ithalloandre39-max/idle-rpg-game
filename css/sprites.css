@@ -1,0 +1,53 @@
+/* SPRITE STYLES */
+
+/* HERÓIS */
+.hero-sprite.guerreiro {
+  background-color: #8b4513;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%238b4513" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">⚔️</text></svg>');
+}
+
+.hero-sprite.arqueiro {
+  background-color: #228b22;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%23228b22" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">🏹</text></svg>');
+}
+
+.hero-sprite.mago {
+  background-color: #4b0082;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%234b0082" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">✨</text></svg>');
+}
+
+.hero-sprite.ladrao {
+  background-color: #2f4f4f;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%232f4f4f" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">🔪</text></svg>');
+}
+
+/* INIMIGOS */
+.enemy-sprite.esqueleto {
+  background-color: #696969;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%23696969" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">💀</text></svg>');
+}
+
+.enemy-sprite.goblin {
+  background-color: #6b8e23;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%236b8e23" width="32" height="32"/><text x="16" y="24" font-size="18" fill="white" text-anchor="middle" font-weight="bold">👹</text></svg>');
+}
+
+.enemy-sprite.orc {
+  background-color: #556b2f;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%23556b2f" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">👺</text></svg>');
+}
+
+.enemy-sprite.slime {
+  background-color: #32cd32;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%2332cd32" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">💚</text></svg>');
+}
+
+.enemy-sprite.aranha {
+  background-color: #8b0000;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%238b0000" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">🕷️</text></svg>');
+}
+
+.enemy-sprite.morcego {
+  background-color: #191970;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect fill="%23191970" width="32" height="32"/><text x="16" y="24" font-size="20" fill="white" text-anchor="middle" font-weight="bold">🦇</text></svg>');
+}
